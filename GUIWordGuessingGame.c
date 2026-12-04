@@ -54,6 +54,7 @@ int fetchWord() //Uses the global variable of length to decide which list to fet
 {
     char filename[10];
     char temp[100];
+    wordCount = 0;
     
     sprintf(filename , "%d.txt" , length);
 
